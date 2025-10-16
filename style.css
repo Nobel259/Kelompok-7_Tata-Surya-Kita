@@ -1,0 +1,171 @@
+/* LATAR BELAKANG TATA SURYA BERGERAK */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  color: white;
+  background: radial-gradient(circle at top, #01010f, #000);
+  position: relative;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 50, 0.8);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #00bfff;
+}
+
+.planet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.planet-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  text-align: center;
+  padding: 10px;
+  animation: orbit 6s linear infinite;
+}
+
+.planet-card:nth-child(2) { animation-duration: 8s; }
+.planet-card:nth-child(3) { animation-duration: 10s; }
+.planet-card:nth-child(4) { animation-duration: 12s; }
+
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(10px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(10px) rotate(-360deg); }
+}
+
+.planet-card:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.planet-card img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.info {
+  text-align: center;
+  margin: 20px;
+  padding: 10px;
+}
+
+.tentang {
+  text-align: center;
+  padding: 20px;
+}
+
+.tentang img {
+  width: 300px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/* STYLE UNTUK FORM KONTAK */
+.kontak {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.kontak form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.kontak input,
+.kontak textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.kontak button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #ff0000;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.kontak button:hover {
+  background-color: #008ccc;
+}
+
+#hasilValidasi {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* STYLE UNTUK MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.362);
+}
+
+.modal-content {
+  background-color: rgb(0, 0, 0);
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #817e7e;
+  width: 80%;
+  max-width: 500px;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: white;
+  text-decoration: none;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.modal-content img {
+  margin: 20px 0;
+}

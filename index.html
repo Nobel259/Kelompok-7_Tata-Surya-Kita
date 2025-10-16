@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tata Surya Kita | Beranda</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌞 Tata Surya Kita</h1>
+    <p>Menjelajahi planet-planet yang mengelilingi Matahari</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="konten">
+      <h2>Planet di Tata Surya</h2>
+      <div class="planet-grid">
+        <div class="planet-card" onclick="tampilInfo('Merkurius')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg" alt="Merkurius">
+          <p>Merkurius</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Venus')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg" alt="Venus">
+          <p>Venus</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Bumi')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="Bumi">
+          <p>Bumi</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Mars')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars">
+          <p>Mars</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Jupiter')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Jupiter_and_its_shrunken_Great_Red_Spot.jpg" alt="Jupiter">
+          <p>Jupiter</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Saturnus')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saturn_during_Equinox.jpg/500px-Saturn_during_Equinox.jpg" alt="Saturnus">
+          <p>Saturnus</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Uranus')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg" alt="Uranus">
+          <p>Uranus</p>
+        </div>
+        <div class="planet-card" onclick="tampilInfo('Neptunus')">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/500px-Neptune_Voyager2_color_calibrated.png" alt="Neptunus">
+          <p>Neptunus</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="infoPlanet" class="info">
+      <h3>Klik planet untuk melihat informasi</h3>
+      <p id="deskripsiPlanet"></p>
+    </section>
+
+    <!-- Modal untuk informasi planet -->
+    <div id="modalPlanet" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <img id="modalImage" src="https://i.pinimg.com/736x/bf/5b/99/bf5b998795e7f6c43185318ced6bff7a.jpg" alt="Planet" style="width: 200px; border-radius: 50%;">
+        <p id="modalDescription"></p>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tata Surya Kita | Tentang Kami</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tentang Kami</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="tentang">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg" alt="Tata Surya">
+    <p>
+      Website ini dibuat untuk mengenal Tata Surya kita. 
+      Anda dapat belajar tentang planet-planet yang mengorbit Matahari dengan interaktif. 
+    </p>
+
+    <!-- FORM KONTAK UNTUK VALIDASI -->
+    <section class="kontak">
+      <h2>Hubungi Kami</h2>
+      <form id="formKontak" onsubmit="return validasiForm()">
+        <input type="text" id="nama" placeholder="Nama Anda">
+        <input type="email" id="email" placeholder="Email Anda">
+        <textarea id="pesan" placeholder="Pesan..."></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+      <p id="hasilValidasi"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
